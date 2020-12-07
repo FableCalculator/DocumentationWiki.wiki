@@ -79,3 +79,14 @@ d) 2,777
 
 e) 2,500 
 
+**7.- Which of the following is true regarding how the FABLE Calculator models imports and exports?**
+
+a) Imports are computed based on total consumption (endogenous), while exports are exogenous
+
+b) Both imports and exports are exogenous
+
+c) Both imports and exports are endogenous
+
+d) Exports are endogenous and expressed in 1000 tons because the determinants of the demand outside the country are not represented in the model
+
+e) Exports are endogenous while imports are exogenous
