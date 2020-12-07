@@ -1,3 +1,7 @@
+## Training Materials
+
+### 2.3 Exercise Beginners
+
 The diet scenario determines the targeted average daily kilocalorie consumption per capita (kcal/cap/day) for each food group and each time step. Scenarios include IIASA-GLOBIOM SSP scenarios where future consumption levels depend on GDP per capita and income elasticities [incelas] from USDA. 
 
 We compute the difference between the kilocalorie consumption per food group in the selected diet and the consumption level observed in 2010. This difference is then progressively reduced over time starting in 2015 in order to match the selected diet in 2050. Several implementation rates of the target can be chosen. Corresponding shifters are computed for each time step. The shifters are the same for all the products within a food group.
