@@ -1,7 +1,7 @@
 [1. Introduction](https://github.com/FableCalculator/DocumentationWiki/wiki/1_Introduction)
 
 [2. Scenarios](https://github.com/FableCalculator/DocumentationWiki/wiki/2_Scenarios)
-> [Training Materials]
+> [Training Materials](https://github.com/FableCalculator/DocumentationWiki/wiki/2_Z_Training-Materials1.--Quiz---Beginners)
 
 [3. Calculation Steps](https://github.com/FableCalculator/DocumentationWiki/wiki/3_Calculation-Steps)
 
