@@ -1,5 +1,7 @@
 ## Training Materials
 
+2.1 Quiz Beginners
+
 **1.- What is a parameter?**
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
