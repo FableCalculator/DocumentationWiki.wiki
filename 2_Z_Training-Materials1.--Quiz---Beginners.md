@@ -65,3 +65,17 @@ c) The conditions that a modeler establishes before the model is run to make pre
 d) A constant in model simulations except when it is changed for a specific scenario (i.e. the modeler decides on its value before running the model) - this is an input of the model
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
+
+
+** 6.- If the targeted food consumption of your calculator is 2,200 kcal/cap/day and the food waste at the household level represents 30%, the total market supply needs to correspond to an average consumption level of how many kcal/cap/day?**
+
+a) 2,200
+
+b) 3,500
+
+c) 3,142
+
+d) 2,777
+
+e) 2,500 
+
