@@ -1,3 +1,7 @@
+## Training Materials
+
+### 2.1 Exercise Beginners
+
 The FABLE calculator includes a scenario on GDP, which follows SSP storylines, in 3 alternative GDP projections taken from the IIASA-SSP database: SSP1 to SSP3 (Riahi et al., 2017).
  
 Dietary evolution depends on the evolution of GDP per capita and the income elasticity of each food group.
