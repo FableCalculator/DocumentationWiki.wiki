@@ -10,6 +10,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
+
 **2.- What is a variable?**
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
@@ -35,6 +36,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
+
 **4.- What is pathway?**
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
@@ -46,6 +48,7 @@ c) The conditions that a modeler establishes before the model is run to make pre
 d) A constant in model simulations except when it is changed for a specific scenario (i.e. the modeler decides on its value before running the model) - this is an input of the model
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
+
 
 **5.- What are assumptions?**
 
