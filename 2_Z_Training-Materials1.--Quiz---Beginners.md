@@ -67,7 +67,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
 
-** 6.- If the targeted food consumption of your calculator is 2,200 kcal/cap/day and the food waste at the household level represents 30%, the total market supply needs to correspond to an average consumption level of how many kcal/cap/day?**
+**6.- If the targeted food consumption of your calculator is 2,200 kcal/cap/day and the food waste at the household level represents 30%, the total market supply needs to correspond to an average consumption level of how many kcal/cap/day?**
 
 a) 2,200
 
