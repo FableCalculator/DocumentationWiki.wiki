@@ -1,6 +1,10 @@
-Objective: Analyze how different scenarios impact the results
+## Training Materials
 
-Tradeoff: Afforestation vs Productive land
+### 2.1 Exercise Beginners
+
+**Objective: Analyze how different scenarios impact the results**
+
+**Tradeoff: Afforestation vs Productive land**
 
 Afforestation (or reforestation) is exogenously driven in the FABLE Calculator.
  
