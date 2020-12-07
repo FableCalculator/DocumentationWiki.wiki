@@ -1,3 +1,7 @@
+## Training Materials
+
+### 2.2 Exercise Beginners
+
 Change the GDP scenarios in your calculator, and look at how the following tables[columns] change:
 
 calc_hum_demand[gdp]
