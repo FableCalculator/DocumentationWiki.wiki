@@ -1,6 +1,6 @@
 ## Training Materials
 
-2.1 Quiz Beginners
+### 2.1 Quiz Beginners
 
 **1.- What is a parameter?**
 
