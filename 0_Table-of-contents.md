@@ -22,8 +22,7 @@
 
 >> [Training Materials: Troubleshooting differences with historical data](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate-2.-Differences-with-historical-data)
 
->>>> [Training Materials: Troubleshooting duplicated values](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate-3.-Duplicated-values-in-data)
-
+>> [Training Materials: Troubleshooting duplicated values](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate-3.-Duplicated-values-in-data)
 
 
 > [3.5 Feasible production, trade, and consumption](https://github.com/FableCalculator/DocumentationWiki/wiki/3_5.-Feasible-production,-trade,-and-consumption)
