@@ -1,6 +1,6 @@
 ## Training Materials
 
-### 3.4 Troubleshooting differences in land
+### 3.4 Troubleshooting land differences in various years
 
 Problem statement: The other land category drops between 2010 and 2015 in a strange way i.e. the drop is much higher than for the other periods
 
