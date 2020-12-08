@@ -1,3 +1,7 @@
+## Training Materials
+
+### 3.4 Troubleshooting duplicated values
+
 The problem reported by the country team is that the Scenario of TABLE: PA_Scen of PA  Expansion creates problems with food results. The problem is shown in the following comparison of food indicators when one selects on and off respectively the relevant protected areas scenario:
 
 ![](https://user-images.githubusercontent.com/68918893/101497141-ef5b8080-396a-11eb-97d6-92ec102bed0a.png)
