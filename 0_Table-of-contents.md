@@ -21,7 +21,7 @@
 >> [Training Materials: Troubleshooting land](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate)
 
 > [3.5 Feasible production, trade, and consumption](https://github.com/FableCalculator/DocumentationWiki/wiki/3_5.-Feasible-production,-trade,-and-consumption)
->> [Training Materials: Quiz](https://github.com/FableCalculator/DocumentationWiki/wiki/3_Z_Training-Materials:-Quiz)
+
 
 [4. Results Indicators](https://github.com/FableCalculator/DocumentationWiki/wiki/4_Results-Indicators)
 
