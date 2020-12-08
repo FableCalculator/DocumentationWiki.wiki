@@ -31,7 +31,7 @@ _The expansion of productive land [MaxExpansion] is explained by three component
 
 ![](https://user-images.githubusercontent.com/68918893/101495114-6c392b00-3968-11eb-8235-e9bae94047c7.png)
 
-_Such change of 278 kha of PlantArea between 2010 and 2015 explained most of the sudden change of 377 kha mentioned above and was atypical in comparison with the rest of the years analyzed. Delving into what caused this change for these products, it was found that there was an error in the way the calculator incorporated feed into the calculated consumption of all products. Once this error was fixed, the numbers above improved. 
+_Such change of 278 kha of PlantArea between 2010 and 2015 explained most of the sudden change of 377 kha mentioned above and was atypical in comparison with the rest of the years analyzed. Delving into what caused this change for these products, it was found that there was an error in the way the calculator incorporated feed into the calculated consumption of all products. Once this error was fixed, the numbers above improved._
 
 
 
