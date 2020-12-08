@@ -6,6 +6,7 @@
 [3. Calculation Steps](https://github.com/FableCalculator/DocumentationWiki/wiki/3_Calculation-Steps)
 
 > [3.1 Human Demand](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1.-Human-Demand)
+>> [Training Materials](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1_Z_Training-Materials:-Video-Targeted-human-demand)
 
 > [3.2 Livestock](https://github.com/FableCalculator/DocumentationWiki/wiki/3_2.-Livestock)
 
