@@ -4,7 +4,7 @@
 
 In the following link you may find the video:
 
-[Link to video]()
+[Link to video](https://www.youtube.com/watch?v=EoHMFyBWLGw&list=PLYxmU5UzqtmoXThzZ6QvEB9gLE5mh-FA6&index=4)
 
 The text of the video is below:
 
