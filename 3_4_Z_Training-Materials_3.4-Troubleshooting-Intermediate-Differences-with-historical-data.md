@@ -1,3 +1,7 @@
+## Training Materials
+
+### 3.4 Troubleshooting land differences with historical data
+
 A country team had problems with the match of Other Land and Pastureland cover types with historical data, as follows:
 
 ![](https://user-images.githubusercontent.com/68918893/101496383-ff269500-3969-11eb-841d-e9d08c01e9bf.png)
