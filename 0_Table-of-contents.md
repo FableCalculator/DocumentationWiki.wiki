@@ -18,6 +18,8 @@
 >> [Training Materials: Quiz](https://github.com/FableCalculator/DocumentationWiki/wiki)
 
 > [3.4 Land](https://github.com/FableCalculator/DocumentationWiki/wiki/3.4-Land)
+
+>> [Training Materials: Troubleshooting Intro](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate-Intro)
 >> [Training Materials: Troubleshooting land differences in various years](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate)
 
 >> [Training Materials: Troubleshooting differences with historical data](https://github.com/FableCalculator/DocumentationWiki/wiki/3_4_Z_Training-Materials_3.4-Troubleshooting-Intermediate-2.-Differences-with-historical-data)
