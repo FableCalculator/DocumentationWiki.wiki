@@ -1,3 +1,13 @@
+# Training Materials
+
+3.3 Video: Crops
+
+In the following link you may find the video:
+
+[Link to video]()
+
+The text of the video is below:
+
 _Welcome to this series of videos to help you learn to use the FABLE Calculator to adapt it to the realities of your home country. In this video, we will review the computation of the targeted crop production._
 
 ![](https://user-images.githubusercontent.com/68918893/101488461-ee712180-395f-11eb-82a4-eecfa44add49.png)
