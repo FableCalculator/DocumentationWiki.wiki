@@ -10,6 +10,7 @@
 >> [Training Materials: Video](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1_Z_Training-Materials:-Video-Targeted-human-demand)
 
 > [3.2 Livestock](https://github.com/FableCalculator/DocumentationWiki/wiki/3_2.-Livestock)
+>> [Training Materials: Video](https://github.com/FableCalculator/DocumentationWiki/wiki/3_2_Z_Training-Materials:-Video-Livestock)
 
 > [3.3 Crops](https://github.com/FableCalculator/DocumentationWiki/wiki/3_3.-Crops)
 
