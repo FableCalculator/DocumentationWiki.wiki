@@ -1,12 +1,13 @@
 [1. Introduction](https://github.com/FableCalculator/DocumentationWiki/wiki/1_Introduction)
+> [Training Materials: Video](https://github.com/FableCalculator/DocumentationWiki/wiki/1_Z_Training-Materials:-Video-Introduction-to-FABLE-Calculator)
 
 [2. Scenarios](https://github.com/FableCalculator/DocumentationWiki/wiki/2_Scenarios)
-> [Training Materials](https://github.com/FableCalculator/DocumentationWiki/wiki/2_Z_Training-Materials1.--Quiz---Beginners)
+> [Training Materials: Quiz](https://github.com/FableCalculator/DocumentationWiki/wiki/2_Z_Training-Materials1.--Quiz---Beginners)
 
 [3. Calculation Steps](https://github.com/FableCalculator/DocumentationWiki/wiki/3_Calculation-Steps)
 
 > [3.1 Human Demand](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1.-Human-Demand)
->> [Training Materials](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1_Z_Training-Materials:-Video-Targeted-human-demand)
+>> [Training Materials: Video](https://github.com/FableCalculator/DocumentationWiki/wiki/3_1_Z_Training-Materials:-Video-Targeted-human-demand)
 
 > [3.2 Livestock](https://github.com/FableCalculator/DocumentationWiki/wiki/3_2.-Livestock)
 
