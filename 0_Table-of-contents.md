@@ -15,7 +15,7 @@
 > [3.3 Crops](https://github.com/FableCalculator/DocumentationWiki/wiki/3_3.-Crops)
 >> [Training Materials: Video](https://github.com/FableCalculator/DocumentationWiki/wiki/3_3_Z_Training-Materials:-Video-Crops)
 
-> [Training Materials: Quiz](https://github.com/FableCalculator/DocumentationWiki/wiki)
+> [3.4 Training Materials: Quiz](https://github.com/FableCalculator/DocumentationWiki/wiki)
 
 > [3.4 Land](https://github.com/FableCalculator/DocumentationWiki/wiki/3.4-Land)
 
